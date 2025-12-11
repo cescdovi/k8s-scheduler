@@ -1,0 +1,1 @@
+- todos los elementos del cluster (scheduler, apiserver...) están desplegados como un pod en un namespace llamado kube-system
